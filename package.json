@@ -1,0 +1,9 @@
+{
+  "name": "shift-change-classroom",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A teacher-paced multiplayer career skills game",
+  "type": "module",
+  "engines": { "node": ">=22 <25" },
+  "scripts": { "start": "node server.js", "test": "node --test" }
+}

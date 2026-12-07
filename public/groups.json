@@ -1,0 +1,32 @@
+[
+  {
+    "id": "search",
+    "title": "Find your fit",
+    "alt": "A student explores jobs at a library computer."
+  },
+  {
+    "id": "listing",
+    "title": "Read the listing",
+    "alt": "A café worker pins a hiring notice to a board."
+  },
+  {
+    "id": "apply",
+    "title": "Build your application",
+    "alt": "A student writes on a form beside a laptop."
+  },
+  {
+    "id": "interview",
+    "title": "Meet the manager",
+    "alt": "Two people talk across a table in an interview."
+  },
+  {
+    "id": "team",
+    "title": "Work with a crew",
+    "alt": "Two café workers stock a shelf together."
+  },
+  {
+    "id": "schedule",
+    "title": "Plan your shifts",
+    "alt": "A retail worker checks the shift schedule."
+  }
+]

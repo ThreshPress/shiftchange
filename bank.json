@@ -1,0 +1,392 @@
+[
+  {
+    "id": 22,
+    "group": "search",
+    "term": "Interest Inventory",
+    "label": "Career center",
+    "prop": "Do you like fixing things? Helping people?",
+    "prompt": "Which tool matches your likes to jobs?",
+    "wrong": [
+      "Job Description",
+      "Application"
+    ],
+    "why": "An interest inventory asks what you enjoy."
+  },
+  {
+    "id": 24,
+    "group": "search",
+    "term": "Strengths",
+    "label": "Coach’s notes",
+    "prop": "Great at sorting and spotting mistakes.",
+    "prompt": "What are things you do well?",
+    "wrong": [
+      "Benefits",
+      "Duties"
+    ],
+    "why": "Strengths are things you do well."
+  },
+  {
+    "id": 27,
+    "group": "search",
+    "term": "Career",
+    "label": "Work story",
+    "prop": "Trainee cook → line cook → head chef",
+    "prompt": "What is this long-term work path?",
+    "wrong": [
+      "Wage",
+      "Interview"
+    ],
+    "why": "A career is the kind of work you build over time."
+  },
+  {
+    "id": 23,
+    "group": "search",
+    "term": "Job Search",
+    "label": "Browser tabs",
+    "prop": "Open jobs • Local stores • Weekend work",
+    "prompt": "What are you doing when you look for open jobs?",
+    "wrong": [
+      "Networking",
+      "Mock Interview"
+    ],
+    "why": "A job search means looking for work that fits you."
+  },
+  {
+    "id": 18,
+    "group": "search",
+    "term": "Networking",
+    "label": "Message to a coach",
+    "prop": "“I’m looking for work. Know anyone hiring?”",
+    "prompt": "What is asking people you know for job leads?",
+    "wrong": [
+      "Interview",
+      "Application"
+    ],
+    "why": "Networking uses your connections to find leads."
+  },
+  {
+    "id": 26,
+    "group": "listing",
+    "term": "Job Posting",
+    "label": "Shop window",
+    "prop": "HELP WANTED • Weekend cashier",
+    "prompt": "What is this hiring ad called?",
+    "wrong": [
+      "Resume",
+      "Thank-You Note"
+    ],
+    "why": "A job posting announces an opening."
+  },
+  {
+    "id": 2,
+    "group": "listing",
+    "term": "Job Description",
+    "label": "Staff handbook",
+    "prop": "Stock clerk • Tasks and skills for this role",
+    "prompt": "What tells you what a job involves?",
+    "wrong": [
+      "Contact Information",
+      "Reference"
+    ],
+    "why": "A job description explains a role and its tasks."
+  },
+  {
+    "id": 3,
+    "group": "listing",
+    "term": "Qualifications",
+    "label": "Before you apply",
+    "prop": "Must know how to use a cash register.",
+    "prompt": "What are the skills needed to get hired?",
+    "wrong": [
+      "Benefits",
+      "Duties"
+    ],
+    "why": "Qualifications are skills, education, or experience a job requires."
+  },
+  {
+    "id": 6,
+    "group": "listing",
+    "term": "Duties",
+    "label": "Today’s checklist",
+    "prop": "Refill cups • Wipe tables • Restock lids",
+    "prompt": "What do you call your assigned tasks?",
+    "wrong": [
+      "Strengths",
+      "Benefits"
+    ],
+    "why": "Duties are the tasks a worker is expected to do."
+  },
+  {
+    "id": 12,
+    "group": "listing",
+    "term": "Benefits",
+    "label": "Employee offer",
+    "prop": "Paid days off + health insurance",
+    "prompt": "What are these extras from a job?",
+    "wrong": [
+      "Wage",
+      "Qualifications"
+    ],
+    "why": "Benefits are extras an employer offers along with pay."
+  },
+  {
+    "id": 1,
+    "group": "apply",
+    "term": "Application",
+    "label": "Hiring desk",
+    "prop": "Fill in your name. Choose a job. Sign here.",
+    "prompt": "Which form asks for a job?",
+    "wrong": [
+      "Resume",
+      "Job Posting"
+    ],
+    "why": "You fill out an application to ask for a job."
+  },
+  {
+    "id": 16,
+    "group": "apply",
+    "term": "Resume",
+    "label": "One-page file",
+    "prop": "Education • Skills • Work history",
+    "prompt": "What document gives this work summary?",
+    "wrong": [
+      "Application",
+      "Job Description"
+    ],
+    "why": "A resume sums up your skills, education, and experience."
+  },
+  {
+    "id": 10,
+    "group": "apply",
+    "term": "Contact Information",
+    "label": "Top of the page",
+    "prop": "Alex Lee • 555-0142 • alex@example.org",
+    "prompt": "What helps the employer reach Alex?",
+    "wrong": [
+      "Availability",
+      "Experience"
+    ],
+    "why": "Contact information includes a name, phone number, or email."
+  },
+  {
+    "id": 8,
+    "group": "apply",
+    "term": "Reference",
+    "label": "Manager’s request",
+    "prop": "“Who can tell me about your work?”",
+    "prompt": "What is a coach who speaks about your work?",
+    "wrong": [
+      "Employer",
+      "Customer"
+    ],
+    "why": "A reference is someone who can describe your work to an employer."
+  },
+  {
+    "id": 28,
+    "group": "apply",
+    "term": "Experience",
+    "label": "My background",
+    "prop": "Volunteered at a food pantry last summer.",
+    "prompt": "What is work you have done before?",
+    "wrong": [
+      "Availability",
+      "Benefits"
+    ],
+    "why": "Experience includes past jobs, activities, and volunteer work."
+  },
+  {
+    "id": 5,
+    "group": "interview",
+    "term": "Interview",
+    "label": "Calendar invite",
+    "prop": "Meet the hiring manager • Tuesday at 3",
+    "prompt": "The manager asks why you want the job. What is this meeting?",
+    "wrong": [
+      "Job Search",
+      "Interest Inventory"
+    ],
+    "why": "An interview is a hiring conversation with an employer."
+  },
+  {
+    "id": 21,
+    "group": "interview",
+    "term": "Mock Interview",
+    "label": "Practice session",
+    "prop": "Your teacher plays the hiring manager.",
+    "prompt": "What is this practice meeting called?",
+    "wrong": [
+      "Job Posting",
+      "Application"
+    ],
+    "why": "A mock interview lets you practice before a real interview."
+  },
+  {
+    "id": 13,
+    "group": "interview",
+    "term": "Body Language",
+    "label": "Across the table",
+    "prop": "A worker smiles and nods without speaking.",
+    "prompt": "What sends this silent message?",
+    "wrong": [
+      "Wage",
+      "Networking"
+    ],
+    "why": "Body language uses posture, gestures, and facial expressions."
+  },
+  {
+    "id": 19,
+    "group": "interview",
+    "term": "Eye Contact",
+    "label": "In conversation",
+    "prop": "Two people briefly look at each other’s eyes.",
+    "prompt": "What is this specific action called?",
+    "wrong": [
+      "Posture",
+      "Handshake"
+    ],
+    "why": "Eye contact means looking toward someone’s eyes. People show attention in different ways."
+  },
+  {
+    "id": 14,
+    "group": "interview",
+    "term": "First Impression",
+    "label": "At the doorway",
+    "prop": "“We just met. Sam seems friendly.”",
+    "prompt": "What is the manager’s first thought about Sam?",
+    "wrong": [
+      "Reference",
+      "Experience"
+    ],
+    "why": "A first impression forms when people first meet."
+  },
+  {
+    "id": 17,
+    "group": "interview",
+    "term": "Thank-You Note",
+    "label": "Sent after the meeting",
+    "prop": "“Thanks for meeting with me today.”",
+    "prompt": "What did the applicant send?",
+    "wrong": [
+      "Job Description",
+      "Resume"
+    ],
+    "why": "A thank-you note shows appreciation after an interview."
+  },
+  {
+    "id": 15,
+    "group": "team",
+    "term": "Teamwork",
+    "label": "Stockroom plan",
+    "prop": "“I’ll unpack. You shelve. We’ll finish together.”",
+    "prompt": "Which skill helps the crew finish together?",
+    "wrong": [
+      "Networking",
+      "Eye Contact"
+    ],
+    "why": "Teamwork means working together on a shared task."
+  },
+  {
+    "id": 9,
+    "group": "team",
+    "term": "Communication",
+    "label": "Shift handoff",
+    "prop": "“We’re out of lids.” “Got it. I’ll order more.”",
+    "prompt": "Which skill passes information between shifts?",
+    "wrong": [
+      "Availability",
+      "Experience"
+    ],
+    "why": "Communication shares information by talking, listening, or writing."
+  },
+  {
+    "id": 4,
+    "group": "team",
+    "term": "Soft Skill",
+    "label": "Supervisor’s note",
+    "prop": "Patient with customers. Listens carefully.",
+    "prompt": "What type of skill is patience?",
+    "wrong": [
+      "Hard Skill",
+      "Wage"
+    ],
+    "why": "Soft skills include people skills and work habits."
+  },
+  {
+    "id": 30,
+    "group": "team",
+    "term": "Hard Skill",
+    "label": "Training completed",
+    "prop": "Can scan items and run the register.",
+    "prompt": "What type of skill did the cashier learn?",
+    "wrong": [
+      "Soft Skill",
+      "Benefit"
+    ],
+    "why": "A hard skill is a specific task learned through training or practice."
+  },
+  {
+    "id": 11,
+    "group": "team",
+    "term": "Dependable",
+    "label": "Attendance record",
+    "prop": "On time. Ready to work. Every shift.",
+    "prompt": "Which word describes someone the crew can count on?",
+    "wrong": [
+      "Part-Time",
+      "Full-Time"
+    ],
+    "why": "A dependable worker follows through on commitments."
+  },
+  {
+    "id": 20,
+    "group": "schedule",
+    "term": "Availability",
+    "label": "Message to manager",
+    "prop": "“I can work Tuesdays and Thursdays after 4.”",
+    "prompt": "What is the worker sharing?",
+    "wrong": [
+      "Experience",
+      "Wage"
+    ],
+    "why": "Availability means the days and times you can work."
+  },
+  {
+    "id": 7,
+    "group": "schedule",
+    "term": "Wage",
+    "label": "Pay offer",
+    "prop": "Store assistant • $16 per hour",
+    "prompt": "What is this hourly pay called?",
+    "wrong": [
+      "Benefit",
+      "Duty"
+    ],
+    "why": "A wage is pay for work, often listed by the hour."
+  },
+  {
+    "id": 25,
+    "group": "schedule",
+    "term": "Part-Time",
+    "label": "Weekend schedule",
+    "prop": "Saturday + Sunday • 12 hours a week",
+    "prompt": "Which work schedule fits these hours?",
+    "wrong": [
+      "Full-Time",
+      "Overtime"
+    ],
+    "why": "Part-time work uses fewer hours than a full-time schedule."
+  },
+  {
+    "id": 29,
+    "group": "schedule",
+    "term": "Full-Time",
+    "label": "Weekly schedule",
+    "prop": "Five 8-hour shifts • 40 hours total",
+    "prompt": "Which work schedule fits this week?",
+    "wrong": [
+      "Part-Time",
+      "Overtime"
+    ],
+    "why": "A 40-hour week is a common full-time schedule."
+  }
+]
